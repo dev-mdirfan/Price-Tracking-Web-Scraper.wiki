@@ -1,7 +1,7 @@
 Absolutely, let's break down each topic step by step:
 
 ### 1. Web Scraping:
-   - **Basic Concepts**: Understand what web scraping is and how it works. Web scraping involves extracting data from websites using automated methods.
+   - **[Basic Concepts](https://github.com/dev-mdirfan/Price-Tracking-Web-Scraper/wiki/1.1.-Web-Scraping-using-Playwright-in-Python)**: Understand what web scraping is and how it works. Web scraping involves extracting data from websites using automated methods.
    - **HTML Structure**: Learn the basics of HTML structure, including tags, attributes, and elements. This understanding will help you identify the data you want to scrape from a webpage.
    - **CSS Selectors**: Get familiar with CSS selectors as they are commonly used to locate elements on a webpage. CSS selectors help you specify which elements to scrape.
    - **Robots.txt**: Understand the importance of robots.txt files, which provide guidelines for web crawlers about which pages can be crawled on a website.
